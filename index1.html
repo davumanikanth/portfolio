@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Davu Manikanth | When Life Gives You Tangerines</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Georgia,serif;
+background:linear-gradient(#fffaf2,#ffe8cf,#fdf4ea);
+color:#4b3a2d;
+overflow-x:hidden;
+}
+body:before{
+content:"";
+position:fixed;inset:0;
+background-image:radial-gradient(rgba(255,255,255,.35) 1px,transparent 1px);
+background-size:6px 6px;
+opacity:.3;pointer-events:none}
+nav{
+position:fixed;top:0;width:100%;
+display:flex;justify-content:space-between;
+padding:18px 8%;
+backdrop-filter:blur(12px);
+background:rgba(255,250,242,.55);
+z-index:100}
+nav a{text-decoration:none;color:#6a513d;margin-left:25px}
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:100px 8%;
+position:relative}
+.hero:before{
+content:"";
+position:absolute;
+inset:0;
+background:radial-gradient(circle at top right,#ffd79c55,transparent 40%);
+pointer-events:none}
+h1{
+font-size:72px;
+line-height:.95;
+font-weight:500}
+h1 span{color:#d87a34}
+p{line-height:1.8}
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:14px 28px;
+background:#d87a34;
+color:#fff;
+border-radius:40px;
+text-decoration:none;
+transition:.3s}
+.btn:hover{transform:translateY(-3px)}
+.polaroid{
+background:white;
+padding:16px 16px 50px;
+box-shadow:0 20px 40px rgba(0,0,0,.15);
+transform:rotate(-4deg)}
+.polaroid img{
+width:320px;
+height:420px;
+object-fit:cover;
+display:block}
+section{padding:90px 8%}
+.title{
+font-size:42px;
+margin-bottom:40px;
+text-align:center}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px}
+.card{
+background:#fffefb;
+border-radius:22px;
+padding:28px;
+box-shadow:0 10px 30px rgba(0,0,0,.08);
+transition:.35s}
+.card:hover{
+transform:translateY(-8px) rotate(-1deg)}
+.timeline{
+max-width:700px;
+margin:auto;
+border-left:3px solid #e7b87d;
+padding-left:25px}
+.item{
+margin:35px 0;
+position:relative}
+.item:before{
+content:"🍊";
+position:absolute;
+left:-41px}
+footer{
+padding:60px 20px;
+text-align:center;
+font-style:italic}
+.petal{
+position:fixed;
+top:-20px;
+font-size:20px;
+animation:fall linear forwards;
+pointer-events:none}
+@keyframes fall{
+to{
+transform:translateY(110vh) rotate(360deg);
+opacity:0}}
+@media(max-width:900px){
+.hero{
+flex-direction:column-reverse;
+text-align:center}
+h1{font-size:54px}
+.polaroid img{width:260px;height:340px}}
+</style>
+</head>
+<body>
+
+<nav>
+<div><b>🍊 Davu</b></div>
+<div>
+<a href="#about">Story</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#journey">Journey</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+
+<section class="hero">
+<div>
+<h1>Davu <span>Manikanth</span></h1>
+<br>
+<p>
+A Computer Science student collecting memories,<br>
+building meaningful software, and growing one season at a time.
+</p>
+<a class="btn" href="#projects">Explore My Story</a>
+</div>
+
+<div class="polaroid">
+<img src="FCCFC6B8-18FD-4818-9A84-258F9363668A_1_105_c.jpeg" alt="">
+<center style="margin-top:18px;font-family:cursive;">— Manikanth</center>
+</div>
+</section>
+
+<section id="about">
+<h2 class="title">A Little About My Journey 🌸</h2>
+<p style="max-width:800px;margin:auto;text-align:center;font-size:18px">
+Every project, every challenge, and every bug became another page in my diary.
+Inspired by calm mornings, warm sunsets, and the belief that software can tell beautiful stories.
+</p>
+</section>
+
+<section id="skills">
+<h2 class="title">My Garden of Skills 🌿</h2>
+<div class="grid">
+<div class="card"><h3>Languages</h3><br>Java<br>Python<br>JavaScript<br>C++</div>
+<div class="card"><h3>Frontend</h3><br>HTML<br>CSS<br>React</div>
+<div class="card"><h3>Backend</h3><br>Node.js<br>Express<br>PostgreSQL<br>MongoDB</div>
+<div class="card"><h3>Tools</h3><br>Git<br>GitHub<br>VS Code<br>Cloudinary</div>
+</div>
+</section>
+
+<section id="projects">
+<h2 class="title">Chapters 🍂</h2>
+<div class="grid">
+<div class="card"><h3>🍊 Online Job Portal</h3><br>A full-stack recruitment platform connecting companies and candidates.</div>
+<div class="card"><h3>🌸 AI SaaS Platform</h3><br>Generate content and edit media using AI.</div>
+<div class="card"><h3>🌿 Heart Disease Predictor</h3><br>Machine learning model with 94% accuracy.</div>
+</div>
+</section>
+
+<section id="journey">
+<h2 class="title">Seasons of My Journey 🌾</h2>
+<div class="timeline">
+<div class="item"><h3>2023</h3><p>Began B.Tech in Computer Science.</p></div>
+<div class="item"><h3>2024</h3><p>Completed AI/ML Internship.</p></div>
+<div class="item"><h3>2025</h3><p>Built Full Stack & AI projects.</p></div>
+<div class="item"><h3>Today</h3><p>Preparing for internships and exciting opportunities.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<h2 class="title">Let's Write the Next Chapter Together ✉️</h2>
+<p style="text-align:center">
+📧 davumanikanth@gmail.com<br><br>
+📱 +91 7416019849
+</p>
+</section>
+
+<footer>
+Like the changing seasons, I hope every project leaves behind a meaningful memory. 🍊
+</footer>
+
+<script>
+function petal(){
+let p=document.createElement("div");
+p.className="petal";
+p.innerHTML=Math.random()>.5?"🌸":"🍊";
+p.style.left=Math.random()*100+"vw";
+p.style.animationDuration=5+Math.random()*6+"s";
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),12000);
+}
+setInterval(petal,500);
+</script>
+</body>
+</html>
